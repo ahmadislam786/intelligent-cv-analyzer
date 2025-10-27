@@ -1,0 +1,68 @@
+MICHAEL CHEN
+QA Engineer / Software Tester
+
+CONTACT INFORMATION
+Email: michael.chen@email.com
+Phone: (555) 456-7890
+Location: Austin, TX
+
+OBJECTIVE
+Dedicated QA Engineer with 6+ years of experience in manual and automation testing.
+Expertise in test planning, execution, and defect management across web and mobile applications.
+
+TECHNICAL SKILLS
+Testing Types: Manual Testing, Automation Testing, API Testing, Performance Testing
+Test Automation: Selenium WebDriver, TestNG, JUnit, Cucumber, Appium
+Programming: Java, Python, JavaScript, SQL
+Testing Tools: JIRA, TestRail, Postman, SoapUI, LoadRunner
+CI/CD: Jenkins, Git, Maven, Docker
+Methodologies: Agile, Scrum, Waterfall
+Databases: MySQL, PostgreSQL, Oracle
+Operating Systems: Windows, Linux, macOS
+
+PROFESSIONAL EXPERIENCE
+
+Senior QA Engineer | Quality First Technologies | 2021 - Present
+• Lead automation testing initiatives for web and mobile applications
+• Developed comprehensive test automation frameworks using Selenium and TestNG
+• Performed API testing using Postman and REST Assured
+• Conducted performance testing and load testing using JMeter
+• Mentored junior QA engineers and established testing best practices
+• Reduced testing cycle time by 50% through automation implementation
+
+QA Engineer | Software Solutions Inc. | 2018 - 2021
+• Executed manual testing for web applications across multiple browsers
+• Created and maintained test cases, test plans, and test documentation
+• Performed regression testing, integration testing, and system testing
+• Collaborated with development teams in Agile/Scrum environment
+• Identified and tracked defects using JIRA and TestRail
+• Achieved 99% test coverage for critical application features
+
+Junior QA Tester | Tech Innovations | 2017 - 2018
+• Performed functional testing and user acceptance testing
+• Executed test cases and reported bugs in bug tracking systems
+• Participated in test planning and test design activities
+• Conducted compatibility testing across different platforms
+• Supported production deployments and post-release testing
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Texas at Austin | 2013 - 2017
+
+CERTIFICATIONS
+• ISTQB Certified Tester Foundation Level
+• Selenium WebDriver Certification
+• Agile Testing Certified Professional
+• JIRA Administration Certification
+
+ACHIEVEMENTS
+• Implemented automation framework that reduced manual testing effort by 70%
+• Discovered critical security vulnerabilities preventing potential data breaches
+• Led quality assurance for successful launch of 5 major product releases
+• Maintained 95% defect detection rate across all testing phases
+
+PROJECTS
+E-commerce Testing Suite: Developed comprehensive automation framework for online shopping platform
+Mobile App Testing: Created cross-platform testing strategy for iOS and Android applications
+API Testing Framework: Built reusable API testing suite using REST Assured and TestNG
+Performance Testing: Conducted load testing for high-traffic web applications handling 10K+ concurrent users

@@ -1,0 +1,64 @@
+SARAH JOHNSON
+Data Scientist
+
+CONTACT INFORMATION
+Email: sarah.johnson@email.com
+Phone: (555) 987-6543
+Location: San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Data Scientist with 4+ years of experience in machine learning, statistical analysis,
+and data visualization. Expert in Python, R, and SQL with proven track record in
+delivering actionable insights from complex datasets.
+
+CORE COMPETENCIES
+Programming: Python, R, SQL, Java
+Machine Learning: Scikit-learn, TensorFlow, PyTorch, Keras
+Data Analysis: Pandas, NumPy, Statistics, Probability
+Visualization: Matplotlib, Seaborn, Tableau, Power BI
+Big Data: Hadoop, Spark, Apache Kafka
+Cloud: AWS, Google Cloud Platform
+Tools: Jupyter, Git, Docker, Linux
+
+WORK EXPERIENCE
+
+Senior Data Scientist | Analytics Corp | 2022 - Present
+• Developed machine learning models for customer segmentation and churn prediction
+• Implemented deep learning algorithms using TensorFlow and PyTorch
+• Created automated data pipelines using Apache Spark and Hadoop
+• Presented findings to C-level executives and stakeholders
+• Improved model accuracy by 25% through feature engineering and hyperparameter tuning
+
+Data Scientist | Insights Ltd | 2020 - 2022
+• Built predictive models using Python and Scikit-learn
+• Performed statistical analysis and hypothesis testing
+• Created interactive dashboards using Tableau and Power BI
+• Collaborated with engineering teams to deploy models in production
+• Reduced data processing time by 60% through optimization
+
+Junior Data Analyst | Data Solutions | 2019 - 2020
+• Analyzed large datasets using SQL and Python
+• Created data visualizations and reports for business stakeholders
+• Performed A/B testing and statistical analysis
+• Maintained data quality and integrity across multiple systems
+
+EDUCATION
+Master of Science in Data Science
+Stanford University | 2017 - 2019
+
+Bachelor of Science in Mathematics
+University of California, Berkeley | 2013 - 2017
+
+CERTIFICATIONS
+• AWS Certified Machine Learning Specialty
+• Google Cloud Professional Data Engineer
+• Tableau Desktop Certified Professional
+
+PUBLICATIONS
+• "Advanced Techniques in Customer Churn Prediction" - Journal of Data Science, 2023
+• "Deep Learning Applications in Financial Forecasting" - IEEE Conference, 2022
+
+TECHNICAL PROJECTS
+Fraud Detection System: Developed ML model using ensemble methods achieving 95% accuracy
+Stock Price Prediction: Built LSTM neural network for time series forecasting
+Customer Recommendation Engine: Created collaborative filtering system using matrix factorization

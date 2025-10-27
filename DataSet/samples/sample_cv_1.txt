@@ -1,0 +1,46 @@
+JOHN DOE
+Software Developer
+
+CONTACT INFORMATION
+Email: john.doe@email.com
+Phone: (555) 123-4567
+Location: New York, NY
+
+SUMMARY
+Experienced software developer with 5+ years in web development and data analysis.
+Proficient in Python, JavaScript, and SQL with strong problem-solving skills.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, Java, SQL
+Web Technologies: HTML, CSS, React, Node.js, Express
+Databases: MySQL, PostgreSQL, MongoDB
+Tools & Frameworks: Git, Docker, Django, Flask
+Data Analysis: Pandas, NumPy, Matplotlib
+Cloud Platforms: AWS, Heroku
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Developer | Tech Solutions Inc. | 2021 - Present
+• Developed web applications using React and Node.js
+• Implemented RESTful APIs and database optimization
+• Led team of 3 junior developers on multiple projects
+• Improved application performance by 40% through code optimization
+
+Software Developer | Digital Innovations | 2019 - 2021
+• Built responsive web applications using HTML, CSS, and JavaScript
+• Worked with MySQL and PostgreSQL databases
+• Collaborated with cross-functional teams using Agile methodologies
+• Implemented automated testing using Jest and Selenium
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | 2015 - 2019
+
+CERTIFICATIONS
+• AWS Certified Developer Associate
+• MongoDB Certified Developer
+
+PROJECTS
+E-commerce Platform: Built full-stack application using React, Node.js, and MongoDB
+Data Visualization Dashboard: Created interactive charts using Python and Matplotlib
+API Gateway: Developed microservices architecture using Docker and Kubernetes

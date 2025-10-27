@@ -120,6 +120,7 @@ exports/
 temp/
 logs/
 
-# Large dataset files (optional - you can include sample files)
-# DataSet/*.pdf
-# DataSet/*.docx
+# Large dataset files - exclude to avoid upload issues
+DataSet/*.pdf
+DataSet/*.docx
+DataSet/*.doc
